@@ -1,0 +1,131 @@
+.booking {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: clamp(2rem, 7vw, 7rem);
+  background: var(--color-brown);
+  color: var(--color-offwhite);
+}
+
+.booking .eyebrow {
+  color: var(--color-beige);
+}
+
+.booking h2 em {
+  color: var(--color-sand);
+}
+
+.booking__intro > p:not(.eyebrow) {
+  max-width: 26rem;
+  margin: 1.8rem 0;
+}
+
+.contact-list li {
+  border-top: 1px solid rgba(216, 193, 160, 0.25);
+}
+
+.contact-list a {
+  display: flex;
+  align-items: center;
+  min-height: var(--touch-target);
+  transition:
+    padding 0.4s,
+    color 0.4s;
+}
+
+.contact-list a:hover {
+  padding-left: 0.8rem;
+  color: var(--color-sand);
+}
+
+.booking__platforms {
+  margin-top: 1.5rem;
+  color: var(--color-beige);
+  font-size: 0.85rem;
+}
+
+.booking__platforms a {
+  display: inline-block;
+  padding: 0.7rem 0.15rem;
+  text-decoration: underline;
+}
+
+/* ---------- Form ---------- */
+.booking-form {
+  display: grid;
+  align-content: start;
+  gap: 1.4rem;
+  color-scheme: dark;
+}
+
+.booking-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.booking-form .btn {
+  justify-self: start;
+  margin-top: 0.5rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.field__label {
+  color: var(--color-beige);
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: var(--touch-target);
+  padding: 0.6rem 0;
+  border: 0;
+  border-bottom: 1px solid rgba(216, 193, 160, 0.4);
+  border-radius: 0;
+  background: none;
+  color: var(--color-offwhite);
+  font: 300 1rem var(--font-sans); /* 16px minimum prevents iOS zoom-on-focus */
+}
+
+.field textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+.field select option {
+  color: var(--color-brown);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-bottom-color: var(--color-sand);
+  outline: none;
+}
+
+@media (max-width: 900px) {
+  .booking {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .booking-form__row {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+
+  .booking-form .btn {
+    width: 100%;
+  }
+}

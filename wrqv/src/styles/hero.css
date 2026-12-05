@@ -1,0 +1,133 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  color: var(--color-offwhite);
+  animation: hero-fade-in 1.6s both;
+}
+
+.hero--short {
+  height: 85vh;
+  height: 85svh;
+  min-height: 520px;
+}
+
+@keyframes hero-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.hero__media {
+  position: absolute;
+  inset: 0;
+  background: var(--color-brown);
+}
+
+.hero__media img {
+  width: 100%;
+  height: 115%;
+  object-fit: cover;
+  transform: translateY(var(--parallax, 0px)) scale(1.08);
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(48, 37, 30, 0.78), rgba(48, 37, 30, 0.1) 55%, rgba(48, 37, 30, 0.35));
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 0 var(--gutter) max(6vh, 2.5rem);
+}
+
+.hero .eyebrow {
+  color: var(--color-sand);
+}
+
+.hero__title {
+  margin-bottom: 2.2rem;
+  font-size: clamp(2.9rem, 10vw, 9.5rem);
+}
+
+.hero__title em {
+  color: var(--color-sand);
+}
+
+.hero__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+}
+
+.hero__footer p {
+  max-width: 24rem;
+  font-size: 0.95rem;
+}
+
+.hero__scroll {
+  position: absolute;
+  top: 50%;
+  right: var(--gutter);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: var(--color-sand);
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  writing-mode: vertical-rl;
+}
+
+.hero__scroll::after {
+  content: '';
+  width: 1px;
+  height: 60px;
+  background: var(--color-sand);
+  animation: scroll-line 2.4s infinite;
+}
+
+@keyframes scroll-line {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top;
+  }
+  50% {
+    transform: scaleY(1);
+    transform-origin: top;
+  }
+  51% {
+    transform-origin: bottom;
+  }
+  100% {
+    transform: scaleY(0);
+    transform-origin: bottom;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero__scroll {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero__title {
+    font-size: clamp(2.6rem, 13vw, 4rem);
+  }
+
+  .hero__footer .btn {
+    width: 100%;
+  }
+}

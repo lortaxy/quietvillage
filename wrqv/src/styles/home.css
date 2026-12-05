@@ -1,0 +1,478 @@
+/* ---------- Shared image fill ---------- */
+.intro img,
+.stay img,
+.experience__media img,
+.gallery__item img,
+.discover__background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Introduction ---------- */
+.intro {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 0 2rem;
+  align-items: start;
+}
+
+.intro__text {
+  grid-column: 1 / 6;
+  padding-top: 6rem;
+}
+
+.intro__text h2 {
+  margin-bottom: 2rem;
+}
+
+.intro__text p:not(.eyebrow) {
+  max-width: 30rem;
+}
+
+.intro__text p + p {
+  margin-top: 1.2rem;
+}
+
+.intro__photo {
+  grid-column: 7 / 13;
+  aspect-ratio: 4 / 5;
+}
+
+.intro__photo-small {
+  position: relative;
+  z-index: 2;
+  grid-column: 5 / 8;
+  grid-row: 2;
+  aspect-ratio: 1;
+  margin-top: -6rem;
+  border: 10px solid var(--color-offwhite);
+}
+
+/* ---------- Accommodation ---------- */
+.stay {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem;
+  background: var(--color-sand);
+}
+
+.stay__title {
+  grid-column: 1 / 8;
+}
+
+.stay__photo {
+  overflow: hidden;
+}
+
+.stay__photo--main {
+  grid-column: 1 / 8;
+  aspect-ratio: 4 / 3;
+}
+
+.stay__copy {
+  grid-column: 9 / 13;
+  align-self: center;
+}
+
+.stay__copy p {
+  margin-bottom: 1.5rem;
+}
+
+.price-note {
+  font: 300 1.7rem/1.2 var(--font-serif);
+}
+
+.stay__photo--interior {
+  grid-column: 2 / 6;
+  aspect-ratio: 4 / 5;
+  margin-top: 3rem;
+}
+
+.stay__photo--detail {
+  grid-column: 6 / 9;
+  align-self: end;
+  aspect-ratio: 1;
+}
+
+.stay__photo--exterior {
+  grid-column: 9 / 13;
+  aspect-ratio: 3 / 4;
+  margin-top: 1rem;
+}
+
+/* ---------- Experiences ---------- */
+.experiences__intro {
+  max-width: 46rem;
+  margin-bottom: 5rem;
+}
+
+.experience {
+  margin-bottom: 6rem;
+}
+
+.experience__link {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.experience__media {
+  overflow: hidden;
+}
+
+.experience__media img {
+  transition: transform 1.4s var(--ease-out);
+}
+
+.experience__link:hover img {
+  transform: scale(1.05);
+}
+
+.experience--1 .experience__media {
+  grid-column: 1 / 8;
+  aspect-ratio: 16 / 10;
+}
+
+.experience--1 .experience__body {
+  grid-column: 9 / 13;
+}
+
+.experience--2 .experience__media {
+  grid-column: 6 / 13;
+  grid-row: 1;
+  max-height: 75vh;
+  aspect-ratio: 4 / 5;
+}
+
+.experience--2 .experience__body {
+  grid-column: 1 / 5;
+  grid-row: 1;
+}
+
+.experience--3 .experience__media {
+  grid-column: 3 / 9;
+  aspect-ratio: 3 / 2;
+}
+
+.experience--3 .experience__body {
+  grid-column: 9 / 13;
+}
+
+.experience__number {
+  color: var(--color-terracotta);
+  font: italic 1.2rem var(--font-serif);
+}
+
+.experience__body h3 {
+  margin: 0.5rem 0 1rem;
+  font-size: clamp(2.4rem, 4.5vw, 4.2rem);
+}
+
+.experience__body p {
+  max-width: 24rem;
+}
+
+.experience__cta {
+  display: inline-block;
+  margin-top: 1.2rem;
+  padding-block: 0.6rem;
+  border-bottom: 1px solid var(--color-terracotta);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.experiences__note {
+  color: var(--color-stone);
+  font: italic clamp(1.4rem, 2.6vw, 2.2rem) var(--font-serif);
+  text-align: center;
+}
+
+/* ---------- Discover ---------- */
+.discover {
+  display: flex;
+  align-items: flex-end;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--color-brown);
+  color: var(--color-offwhite);
+}
+
+.discover__background {
+  position: absolute;
+  inset: 0;
+  opacity: 0.5;
+}
+
+.discover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, var(--color-brown) 5%, transparent 70%);
+}
+
+.discover__inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: end;
+  width: 100%;
+}
+
+.discover .eyebrow {
+  color: var(--color-beige);
+}
+
+.discover h2 em {
+  color: var(--color-sand);
+}
+
+.landmark-list li {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.8rem 0;
+  border-top: 1px solid rgba(216, 193, 160, 0.3);
+  font: italic 1.5rem var(--font-serif);
+  transition:
+    padding 0.4s,
+    color 0.4s;
+}
+
+.landmark-list li:hover {
+  padding-left: 1rem;
+  color: var(--color-sand);
+}
+
+.landmark-list span {
+  align-self: center;
+  color: var(--color-beige);
+  font: 0.7rem var(--font-sans);
+  letter-spacing: 0.2em;
+}
+
+/* ---------- Gallery ---------- */
+.gallery__intro {
+  max-width: 50rem;
+  margin-bottom: 4rem;
+}
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-auto-rows: clamp(80px, 11vw, 170px);
+  gap: clamp(0.5rem, 1.5vw, 1.2rem);
+}
+
+.gallery__item {
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: var(--color-sand);
+  cursor: zoom-in;
+}
+
+.gallery__item img {
+  filter: saturate(0.92);
+  transition:
+    transform 1.2s var(--ease-out),
+    filter 0.6s;
+}
+
+.gallery__item:hover img {
+  transform: scale(1.06);
+  filter: none;
+}
+
+.gallery__item--1 { grid-column: 1 / 8; grid-row: span 4; }
+.gallery__item--2 { grid-column: 8 / 13; grid-row: span 3; }
+.gallery__item--3 { grid-column: 8 / 11; grid-row: span 2; }
+.gallery__item--4 { grid-column: 11 / 13; grid-row: span 2; }
+.gallery__item--5 { grid-column: 1 / 5; grid-row: span 3; }
+.gallery__item--6 { grid-column: 5 / 13; grid-row: span 3; }
+.gallery__item--7 { grid-column: 1 / 4; grid-row: span 2; }
+.gallery__item--8 { grid-column: 4 / 9; grid-row: span 2; }
+.gallery__item--9 { grid-column: 9 / 13; grid-row: span 2; }
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(48, 37, 30, 0.96);
+  cursor: zoom-out;
+}
+
+.lightbox img {
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+.lightbox__close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  width: var(--touch-target);
+  height: var(--touch-target);
+  border: 0;
+  background: none;
+  color: var(--color-offwhite);
+  font-size: 2.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* ---------- Reviews ---------- */
+.reviews {
+  background: var(--color-sand);
+}
+
+.reviews__list {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 3rem 2rem;
+  margin: 3rem 0;
+}
+
+.review blockquote {
+  font: italic 300 clamp(1.6rem, 3vw, 2.6rem) / 1.15 var(--font-serif);
+}
+
+.review figcaption {
+  margin-top: 1rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.review--1 { grid-column: 1 / 8; }
+.review--2 { grid-column: 6 / 13; }
+.review--3 { grid-column: 2 / 9; }
+
+/* ---------- Homepage: tablet & phone ---------- */
+@media (max-width: 900px) {
+  .intro,
+  .stay,
+  .experience__link,
+  .discover__inner,
+  .reviews__list {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2rem;
+  }
+
+  .intro__text {
+    padding-top: 0;
+  }
+
+  .intro__photo {
+    aspect-ratio: var(--stacked-ratio);
+    margin-left: 2rem;
+  }
+
+  .intro__photo-small {
+    width: 55%;
+    margin: -4.5rem 0 0;
+  }
+
+  .stay__photo--main,
+  .stay__photo--interior,
+  .stay__photo--exterior {
+    margin: 0;
+    aspect-ratio: var(--stacked-ratio);
+  }
+
+  .stay__photo--detail {
+    align-self: flex-end;
+    width: 65%;
+  }
+
+  .experience {
+    margin-bottom: 4rem;
+  }
+
+  .experience__link {
+    align-items: stretch;
+    gap: 1.2rem;
+  }
+
+  .experience--2 .experience__media {
+    order: -1;
+  }
+
+  .experience .experience__media {
+    max-height: none;
+    aspect-ratio: var(--stacked-ratio);
+  }
+
+  .discover {
+    min-height: 90vh;
+  }
+
+  .discover::after {
+    background: linear-gradient(to top, var(--color-brown) 10%, transparent 90%);
+  }
+
+  .reviews__list {
+    gap: 2.5rem;
+  }
+
+  .gallery__grid {
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: 28vw;
+  }
+
+  .gallery__item--1 { grid-column: 1 / 7; grid-row: span 3; }
+  .gallery__item--2 { grid-column: 1 / 4; grid-row: span 2; }
+  .gallery__item--3 { grid-column: 4 / 7; grid-row: span 2; }
+  .gallery__item--4 { grid-column: 1 / 7; grid-row: span 2; }
+  .gallery__item--5 { grid-column: 1 / 4; grid-row: span 2; }
+  .gallery__item--6 { grid-column: 4 / 7; grid-row: span 2; }
+  .gallery__item--7 { grid-column: 1 / 3; grid-row: span 2; }
+  .gallery__item--8 { grid-column: 3 / 7; grid-row: span 2; }
+  .gallery__item--9 { grid-column: 1 / 7; grid-row: span 2; }
+}
+
+@media (max-width: 600px) {
+  .intro__photo {
+    margin-left: 1rem;
+  }
+
+  .gallery__grid {
+    grid-auto-rows: 34vw;
+  }
+
+  .landmark-list li {
+    font-size: 1.3rem;
+  }
+}
+
+/* ---------- Accommodation: the two tent types ---------- */
+.stay-option {
+  padding: 1.1rem 0;
+  border-top: 1px solid rgba(48, 37, 30, 0.25);
+}
+
+.stay-option h3 {
+  margin-bottom: 0.5rem;
+  font-size: clamp(1.7rem, 2.6vw, 2.3rem);
+}
+
+.stay-option p {
+  margin-bottom: 0.8rem;
+}
+
+.stay-option .price-note {
+  margin-bottom: 0;
+  font-size: 1.25rem;
+}
+
+.stay__copy .text-link {
+  margin-top: 0.8rem;
+}

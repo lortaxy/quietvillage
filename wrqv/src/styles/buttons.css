@@ -1,0 +1,50 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch-target);
+  padding: 0.85rem 2rem;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font: 400 0.72rem/1 var(--font-sans);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background 0.4s,
+    color 0.4s;
+}
+
+.btn:hover {
+  background: var(--color-offwhite);
+  color: var(--color-brown);
+}
+
+/* For buttons on light backgrounds */
+.btn--dark:hover {
+  background: var(--color-brown);
+  color: var(--color-offwhite);
+}
+
+.btn--small {
+  min-height: 44px;
+  padding: 0.6rem 1.25rem;
+}
+
+.text-link {
+  display: inline-block;
+  padding-block: 0.7rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-color: var(--color-terracotta);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.5em;
+  transition: color 0.3s;
+}
+
+.text-link:hover {
+  color: var(--color-terracotta);
+}

@@ -1,0 +1,298 @@
+/* Tour pages: Jeep tours, Hiking, Camel rides */
+
+/* ---------- Overview ---------- */
+.tour-overview {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 3rem 2rem;
+  padding-bottom: 3rem;
+}
+
+.tour-overview__lede {
+  grid-column: 1 / 8;
+  font: 300 clamp(1.8rem, 3.8vw, 3.3rem) / 1.15 var(--font-serif);
+}
+
+.tour-facts {
+  grid-column: 9 / 13;
+}
+
+.tour-facts div {
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--color-beige);
+}
+
+.tour-facts dt {
+  color: var(--color-stone);
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.tour-facts dd {
+  margin: 0;
+}
+
+/* ---------- Options ---------- */
+.tour-options {
+  padding-top: 3rem;
+}
+
+.tour-options__group-title {
+  margin: 4rem 0 3rem;
+  color: var(--color-terracotta);
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  font-style: italic;
+}
+
+.tour-option {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 6rem;
+}
+
+.tour-option__media {
+  grid-column: 1 / 6;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.tour-option__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s var(--ease-out);
+}
+
+.tour-option:hover .tour-option__media img {
+  transform: scale(1.05);
+}
+
+.tour-option__body {
+  grid-column: 7 / 13;
+}
+
+.tour-option--reversed .tour-option__media {
+  grid-column: 8 / 13;
+  grid-row: 1;
+}
+
+.tour-option--reversed .tour-option__body {
+  grid-column: 1 / 7;
+  grid-row: 1;
+}
+
+.tour-option__duration {
+  color: var(--color-terracotta);
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.tour-option__body h3 {
+  margin: 0.6rem 0 1rem;
+  font-size: clamp(2.2rem, 4.4vw, 4rem);
+}
+
+.tour-option__body p {
+  max-width: 26rem;
+}
+
+.tour-option__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 2rem;
+  margin-top: 1.8rem;
+}
+
+/* ---------- "Stay the night" callout ---------- */
+.night-callout {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+  background: var(--color-sand);
+}
+
+.night-callout__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.night-callout__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.night-callout h2 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(2.2rem, 4.5vw, 4rem);
+}
+
+.night-callout p:not(.eyebrow) {
+  max-width: 28rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------- Guest quote ---------- */
+.guest-quote {
+  background: var(--color-brown);
+  color: var(--color-offwhite);
+  text-align: center;
+}
+
+.guest-quote blockquote {
+  max-width: 60rem;
+  margin: 0 auto;
+  font: italic 300 clamp(2rem, 5vw, 4.5rem) / 1.1 var(--font-serif);
+}
+
+.guest-quote figcaption {
+  margin-top: 1.5rem;
+  color: var(--color-beige);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+/* ---------- Other experiences ---------- */
+.more-experiences__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.experience-tile {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--color-brown);
+  color: var(--color-offwhite);
+}
+
+.experience-tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s var(--ease-out);
+}
+
+.experience-tile:hover img {
+  transform: scale(1.05);
+}
+
+.experience-tile::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(48, 37, 30, 0.75), transparent 60%);
+}
+
+.experience-tile div {
+  position: absolute;
+  bottom: 1.3rem;
+  left: 1.5rem;
+  z-index: 2;
+}
+
+.experience-tile h3 {
+  font-size: clamp(2rem, 3.6vw, 3.2rem);
+}
+
+.experience-tile span {
+  display: inline-block;
+  padding-block: 0.4rem;
+  border-bottom: 1px solid var(--color-sand);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* ---------- Tour pages: tablet & phone ---------- */
+@media (max-width: 900px) {
+  .tour-overview,
+  .tour-option,
+  .night-callout,
+  .more-experiences__grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+
+  .tour-option {
+    margin-bottom: 4rem;
+  }
+
+  .tour-option__media,
+  .night-callout__media {
+    aspect-ratio: var(--stacked-ratio);
+  }
+
+  .tour-option--reversed .tour-option__media {
+    order: -1;
+  }
+
+  .tour-options__group-title {
+    margin: 3rem 0 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .tour-option__actions .btn {
+    flex: 1 1 100%;
+  }
+
+  .experience-tile {
+    aspect-ratio: 4 / 3.4;
+  }
+}
+
+/* ---------- Price table and notes ---------- */
+.price-table {
+  max-width: 26rem;
+  margin-top: 1.4rem;
+}
+
+.price-table div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--color-beige);
+}
+
+.price-table dt {
+  color: var(--color-stone);
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.price-table dd {
+  margin: 0;
+  font: 400 1.3rem/1.3 var(--font-serif);
+}
+
+.tour-option__notes {
+  max-width: 26rem;
+  margin-top: 0.9rem;
+  color: var(--color-stone);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.tour-option__notes li + li {
+  margin-top: 0.25rem;
+}
+
+.night-callout__media--second {
+  display: none;
+}

@@ -1,0 +1,28 @@
+/* Design tokens. Breakpoints used across the stylesheets:
+   1100px = navigation collapses to a menu · 900px = multi-column layouts stack · 600px = phones */
+:root {
+  --color-sand: #d8c1a0;
+  --color-beige: #b99a76;
+  --color-terracotta: #a45135;
+  --color-brown: #30251e;
+  --color-brown-deep: #221913;
+  --color-offwhite: #f5f0e8;
+  --color-stone: #8d8173;
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope', system-ui, sans-serif;
+
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+  --section-space: clamp(4.5rem, 11vw, 10rem);
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --touch-target: 48px;
+
+  /* Image ratio used when two-column layouts stack on tablets/phones */
+  --stacked-ratio: 4 / 3;
+}
+
+@media (max-width: 600px) {
+  :root {
+    --stacked-ratio: 4 / 5;
+  }
+}
