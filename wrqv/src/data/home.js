@@ -37,7 +37,7 @@ export const stayOptions = [
   },
 ];
 
-export const heroPhoto = galleryPhotos[0];
+export const heroPhoto = campPhotos[2];
 export const introPhoto = uploadsUrl('2023/06/bf4f19e8-5da9-4f3b-b238-11efaa56372c-e1688480628979.jpg');
 
 export const experienceCards = [
@@ -61,7 +61,7 @@ export const experienceCards = [
     title: 'Hiking',
     description: 'Burdah Arch, Jabel Umm Addamy, Jabel Al Hash and longer desert treks, with nights at camp.',
     path: '/hiking',
-    image: uploadsUrl('2023/06/Hiking-site.jpg'),
+    image: uploadsUrl('2023/07/9c5529f5-35f9-4753-9b12-b54cc9b4c8a1-e1688476747641.jpg'),
   },
 ];
 

@@ -123,9 +123,9 @@ export const tourPages = {
     eyebrow: 'Hiking · Wadi Rum',
     headline: ['On foot,', 'slowly', 'through the stone.'],
     subtitle: 'Guided hikes with a night, or two, at camp.',
-    heroPhoto: uploadsUrl('2023/06/Hiking-site.jpg'),
-    heroAlt: 'Hiking in Wadi Rum',
-    cardPhoto: uploadsUrl('2023/06/Hiking-site.jpg'),
+    heroPhoto: uploadsUrl('2023/07/9c5529f5-35f9-4753-9b12-b54cc9b4c8a1-e1688476747641.jpg'),
+    heroAlt: 'Hikers with the Jordanian flag on a Wadi Rum mountain summit',
+    cardPhoto: uploadsUrl('2023/07/9c5529f5-35f9-4753-9b12-b54cc9b4c8a1-e1688476747641.jpg'),
     lede: 'The sandstone looks different at walking pace. Hike with a licensed guide, then come back to camp for the night.',
     facts: [
       LICENSED_GUIDES,
