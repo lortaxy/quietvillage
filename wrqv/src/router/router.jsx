@@ -4,14 +4,26 @@ import { isInternalPath } from '../utils/urls.js';
 
 /** Minimal client-side router: pushState navigation with path + hash tracking. */
 
+const basePath = import.meta.env.BASE_URL;
+
+function toPublicPath(path) {
+  return `${basePath}${path.slice(1)}`;
+}
+
 export function navigate(to) {
   if (!isInternalPath(to)) return;
-  window.history.pushState({}, '', to);
+  window.history.pushState({}, '', toPublicPath(to));
   window.dispatchEvent(new PopStateEvent('popstate'));
 }
 
 export function normalizePath(pathname) {
-  return pathname.replace(/\/$/, '') || '/';
+  let appPath = pathname;
+  if (basePath !== '/') {
+    const baseWithoutTrailingSlash = basePath.replace(/\/$/, '');
+    if (pathname === baseWithoutTrailingSlash) appPath = '/';
+    else if (pathname.startsWith(basePath)) appPath = `/${pathname.slice(basePath.length)}`;
+  }
+  return appPath.replace(/\/$/, '') || '/';
 }
 
 export function useLocation() {
@@ -38,7 +50,7 @@ export function Link({ to, onClick, children, ...props }) {
   };
 
   return (
-    <a href={isInternalPath(to) ? to : '/'} onClick={handleClick} {...props}>
+    <a href={isInternalPath(to) ? toPublicPath(to) : toPublicPath('/')} onClick={handleClick} {...props}>
       {children}
     </a>
   );

@@ -8,6 +8,7 @@ import { contentSecurityPolicyMeta } from './security/vite-plugin.js';
 const { 'Content-Security-Policy': _csp, 'Strict-Transport-Security': _hsts, ...developmentHeaders } = SECURITY_HEADERS;
 
 export default defineConfig(({ mode }) => ({
+  base: process.env.VITE_BASE_PATH || '/',
   plugins: [react(), contentSecurityPolicyMeta()],
   server: {
     host: 'localhost', // never expose the dev server to the network by default
