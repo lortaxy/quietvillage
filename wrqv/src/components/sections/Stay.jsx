@@ -24,9 +24,11 @@ export default function Stay() {
           <article key={name} className="stay-option">
             <h3>{name}</h3>
             <p>{description}</p>
-            <p className="price-note">
-              <em>{price}</em> {priceNote}
-            </p>
+            {price && (
+              <p className="price-note">
+                <em>{price}</em> {priceNote}
+              </p>
+            )}
           </article>
         ))}
         <Link className="text-link" to="/#book">

@@ -26,9 +26,7 @@ export const stayOptions = [
   {
     name: 'Panorama Eco Wooden Tents',
     description:
-      'Private ensuite bathroom, air conditioning and warm wooden interiors. Double, twin and triple configurations suit couples, families and small groups.',
-    price: '60 JOD',
-    priceNote: 'per tent, per night, added to the tour you choose',
+      'Thoughtfully designed for comfort in the desert, Panorama tents pair warm wooden interiors with a private ensuite bathroom and air conditioning. Double, twin and triple configurations provide a quiet, restorative stay for couples, families and small groups.',
   },
   {
     name: 'Bedouin camp tents',

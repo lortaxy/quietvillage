@@ -7,7 +7,10 @@
 import { uploadsUrl } from '../utils/images.js';
 
 const LICENSED_GUIDES = ['Guides', 'Licensed by the Wadi Rum Protected Area Authority'];
-const SLEEP = ['Sleep', 'Camp tent included in the overnight tours. Panorama tent upgrade: +60 JOD per tent, per night'];
+const SLEEP = [
+  'Sleep',
+  'Camp tent included in the overnight tours. Panorama Eco Wooden Tents offer a private ensuite bathroom, air conditioning and warm wooden interiors.',
+];
 const RATES = ['Rates', 'Per person, in JOD. Guidelines that can change with the season'];
 
 const ENTRY_FEE = 'Wadi Rum entrance fee (5 JOD) not included';

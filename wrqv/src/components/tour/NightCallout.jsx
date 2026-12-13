@@ -19,8 +19,8 @@ export default function NightCallout() {
           dinner and breakfast.
         </p>
         <p>
-          Prefer a private bathroom and air conditioning? Upgrade to a Panorama Eco Wooden Tent for 60 JOD per tent, per
-          night.
+          For added privacy and comfort, upgrade to a Panorama Eco Wooden Tent. Each tent offers a private ensuite
+          bathroom, air conditioning and warm wooden interiors, with double, twin and triple configurations available.
         </p>
         <Link className="text-link" to="/#stay">
           About the tents
