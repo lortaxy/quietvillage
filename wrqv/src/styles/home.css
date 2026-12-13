@@ -371,6 +371,13 @@
     padding-top: 0;
   }
 
+  .intro__text p:not(.eyebrow),
+  .stay__copy,
+  .experience__body p,
+  .experiences__intro {
+    max-width: 36rem;
+  }
+
   .intro__photo {
     aspect-ratio: var(--stacked-ratio);
     margin-left: 2rem;

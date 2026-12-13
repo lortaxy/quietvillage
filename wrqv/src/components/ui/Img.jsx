@@ -14,7 +14,7 @@ export default function Img({ src, alt = '', priority = false, ...props }) {
       src={src}
       alt={alt}
       loading={priority ? 'eager' : 'lazy'}
-      fetchPriority={priority ? 'high' : undefined}
+      fetchpriority={priority ? 'high' : undefined}
       decoding="async"
       onError={handleError}
       {...props}

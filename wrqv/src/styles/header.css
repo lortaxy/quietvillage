@@ -9,12 +9,15 @@
   color: var(--color-offwhite);
   transition:
     background 0.5s,
-    padding 0.5s;
+    padding 0.5s,
+    box-shadow 0.5s;
+  padding-top: calc(1.4rem + env(safe-area-inset-top));
 }
 
 .site-header--solid {
   padding-block: 0.9rem;
   background: rgba(48, 37, 30, 0.94);
+  box-shadow: 0 0.25rem 1.25rem rgba(34, 25, 19, 0.12);
 }
 
 .site-header__brand {
@@ -109,6 +112,7 @@
     padding: 6rem var(--gutter) 3rem;
     overflow-y: auto;
     background: var(--color-brown);
+    background: linear-gradient(145deg, var(--color-brown-deep), var(--color-brown));
     font: 300 clamp(1.8rem, 6vw, 2.4rem) var(--font-serif);
     letter-spacing: 0;
     text-transform: none;
@@ -125,9 +129,13 @@
   }
 
   .site-nav__link {
+    width: min(100%, 22rem);
+    justify-content: center;
+    text-align: center;
     min-height: var(--touch-target);
     display: flex;
     align-items: center;
+    border-bottom: 1px solid rgba(216, 193, 160, 0.12);
   }
 
   .site-nav .btn {

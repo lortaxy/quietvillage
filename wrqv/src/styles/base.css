@@ -17,9 +17,10 @@ html {
 body {
   background: var(--color-offwhite);
   color: var(--color-brown);
-  font: 300 1rem/1.75 var(--font-sans);
+  font: 300 1rem/1.65 var(--font-sans);
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 img {
@@ -48,6 +49,8 @@ h3 {
 
 h2 {
   font-size: clamp(2.5rem, 6.5vw, 6rem);
+  line-height: 1.02;
+  text-wrap: balance;
 }
 
 em {

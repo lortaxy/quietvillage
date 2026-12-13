@@ -56,6 +56,8 @@
 .hero__title {
   margin-bottom: 2.2rem;
   font-size: clamp(2.9rem, 10vw, 9.5rem);
+  line-height: 0.96;
+  text-wrap: balance;
 }
 
 .hero__title em {
@@ -123,8 +125,35 @@
 }
 
 @media (max-width: 600px) {
+  .hero {
+    min-height: 600px;
+  }
+
+  .hero--short {
+    min-height: 480px;
+  }
+
+  .hero__content {
+    padding-bottom: max(2rem, env(safe-area-inset-bottom));
+  }
+
+  .hero .eyebrow {
+    margin-bottom: 1.1rem;
+  }
+
   .hero__title {
     font-size: clamp(2.6rem, 13vw, 4rem);
+    margin-bottom: 1.4rem;
+  }
+
+  .hero__footer {
+    gap: 1rem;
+  }
+
+  .hero__footer p {
+    max-width: 19rem;
+    font-size: 0.85rem;
+    line-height: 1.55;
   }
 
   .hero__footer .btn {

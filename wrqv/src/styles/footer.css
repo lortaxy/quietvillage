@@ -56,6 +56,14 @@
 }
 
 @media (max-width: 600px) {
+  .site-footer {
+    padding-bottom: calc(2rem + env(safe-area-inset-bottom));
+  }
+
+  .site-footer__wordmark {
+    font-size: clamp(2.8rem, 15vw, 4rem);
+  }
+
   .site-footer__columns {
     grid-template-columns: 1fr;
     gap: 2.2rem;

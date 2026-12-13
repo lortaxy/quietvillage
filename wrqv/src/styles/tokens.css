@@ -24,5 +24,7 @@
 @media (max-width: 600px) {
   :root {
     --stacked-ratio: 4 / 5;
+    --gutter: clamp(1.1rem, 5.5vw, 1.5rem);
+    --section-space: clamp(4.25rem, 18vw, 6rem);
   }
 }
